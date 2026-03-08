@@ -13,7 +13,7 @@ const ProfileHeader = ({ theme, toggleTheme }) => {
                 )}
             </button>
             <div className="profile-img">
-                <img src="/images/profile.jpg" alt="Foto de perfil" />
+                <img src={`${import.meta.env.BASE_URL}images/profile.jpg`} alt="Foto de perfil" />
             </div>
             <div className="profile-info">
                 <h1>Hola, soy Martin</h1>
@@ -30,7 +30,7 @@ const ProfileHeader = ({ theme, toggleTheme }) => {
                             <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
                         </a>
                     </div>
-                    <a href="/cv.pdf" download="Martin_CV.pdf" className="btn-cv">
+                    <a href={`${import.meta.env.BASE_URL}cv.pdf`} download="Martin_CV.pdf" className="btn-cv">
                         Descargar CV
                         <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
                     </a>
